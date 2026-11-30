@@ -16,6 +16,7 @@ A collection of LeetCode questions
 | [0035-search-insert-position](https://github.com/udita1294/DSA_Practice/tree/master/0035-search-insert-position) |
 | [0042-trapping-rain-water](https://github.com/udita1294/DSA_Practice/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/udita1294/DSA_Practice/tree/master/0045-jump-game-ii) |
+| [0049-group-anagrams](https://github.com/udita1294/DSA_Practice/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/udita1294/DSA_Practice/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/udita1294/DSA_Practice/tree/master/0055-jump-game) |
 | [0074-search-a-2d-matrix](https://github.com/udita1294/DSA_Practice/tree/master/0074-search-a-2d-matrix) |
@@ -144,6 +145,7 @@ A collection of LeetCode questions
 | ------- |
 | [0001-two-sum](https://github.com/udita1294/DSA_Practice/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/udita1294/DSA_Practice/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0049-group-anagrams](https://github.com/udita1294/DSA_Practice/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/udita1294/DSA_Practice/tree/master/0076-minimum-window-substring) |
 | [0141-linked-list-cycle](https://github.com/udita1294/DSA_Practice/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/udita1294/DSA_Practice/tree/master/0142-linked-list-cycle-ii) |
@@ -242,6 +244,7 @@ A collection of LeetCode questions
 |  |
 | ------- |
 | [0015-3sum](https://github.com/udita1294/DSA_Practice/tree/master/0015-3sum) |
+| [0049-group-anagrams](https://github.com/udita1294/DSA_Practice/tree/master/0049-group-anagrams) |
 | [0088-merge-sorted-array](https://github.com/udita1294/DSA_Practice/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/udita1294/DSA_Practice/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/udita1294/DSA_Practice/tree/master/0217-contains-duplicate) |
@@ -556,6 +559,7 @@ A collection of LeetCode questions
 | [0020-valid-parentheses](https://github.com/udita1294/DSA_Practice/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/udita1294/DSA_Practice/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/udita1294/DSA_Practice/tree/master/0032-longest-valid-parentheses) |
+| [0049-group-anagrams](https://github.com/udita1294/DSA_Practice/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/udita1294/DSA_Practice/tree/master/0076-minimum-window-substring) |
 | [0115-distinct-subsequences](https://github.com/udita1294/DSA_Practice/tree/master/0115-distinct-subsequences) |
 | [0125-valid-palindrome](https://github.com/udita1294/DSA_Practice/tree/master/0125-valid-palindrome) |
