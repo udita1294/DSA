@@ -1,0 +1,25 @@
+class Solution {
+  public:
+    vector<int> dijkstra(vector<vector<vector<int>>> &adj, int src) {
+        int V = adj.size();
+        priority_queue<pair<int,int>,vector<pair<int,int>>,greater<pair<int,int>>>minh;
+        vector<int>result(V,INT_MAX);
+        result[src] = 0;
+        minh.push({0,src});
+        while(!minh.empty()){
+            int d = minh.top().first;
+            int node = minh.top().second;
+            minh.pop();
+            for(auto &vec : adj[node]){
+                int adjNode = vec[0];
+                int wt = vec[1];
+                
+                if(d + wt < result[adjNode]){
+                    result[adjNode] = d + wt;
+                    minh.push({d+wt,adjNode});
+                }
+            }
+        }
+        return result;
+    }
+};
