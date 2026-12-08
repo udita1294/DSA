@@ -437,6 +437,7 @@ A collection of LeetCode questions
 | [0322-coin-change](https://github.com/udita1294/DSA_Practice/tree/master/0322-coin-change) |
 | [0547-number-of-provinces](https://github.com/udita1294/DSA_Practice/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/udita1294/DSA_Practice/tree/master/0733-flood-fill) |
+| [0743-network-delay-time](https://github.com/udita1294/DSA_Practice/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/udita1294/DSA_Practice/tree/master/0785-is-graph-bipartite) |
 | [1020-number-of-enclaves](https://github.com/udita1294/DSA_Practice/tree/master/1020-number-of-enclaves) |
 | [1096-brace-expansion-ii](https://github.com/udita1294/DSA_Practice/tree/master/1096-brace-expansion-ii) |
@@ -453,6 +454,7 @@ A collection of LeetCode questions
 | [0023-merge-k-sorted-lists](https://github.com/udita1294/DSA_Practice/tree/master/0023-merge-k-sorted-lists) |
 | [0239-sliding-window-maximum](https://github.com/udita1294/DSA_Practice/tree/master/0239-sliding-window-maximum) |
 | [0347-top-k-frequent-elements](https://github.com/udita1294/DSA_Practice/tree/master/0347-top-k-frequent-elements) |
+| [0743-network-delay-time](https://github.com/udita1294/DSA_Practice/tree/master/0743-network-delay-time) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/udita1294/DSA_Practice/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/udita1294/DSA_Practice/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1834-single-threaded-cpu](https://github.com/udita1294/DSA_Practice/tree/master/1834-single-threaded-cpu) |
@@ -475,6 +477,7 @@ A collection of LeetCode questions
 | [0543-diameter-of-binary-tree](https://github.com/udita1294/DSA_Practice/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/udita1294/DSA_Practice/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/udita1294/DSA_Practice/tree/master/0733-flood-fill) |
+| [0743-network-delay-time](https://github.com/udita1294/DSA_Practice/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/udita1294/DSA_Practice/tree/master/0785-is-graph-bipartite) |
 | [1020-number-of-enclaves](https://github.com/udita1294/DSA_Practice/tree/master/1020-number-of-enclaves) |
 | [1202-smallest-string-with-swaps](https://github.com/udita1294/DSA_Practice/tree/master/1202-smallest-string-with-swaps) |
@@ -864,6 +867,7 @@ A collection of LeetCode questions
 | [0207-course-schedule](https://github.com/udita1294/DSA_Practice/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/udita1294/DSA_Practice/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/udita1294/DSA_Practice/tree/master/0547-number-of-provinces) |
+| [0743-network-delay-time](https://github.com/udita1294/DSA_Practice/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/udita1294/DSA_Practice/tree/master/0785-is-graph-bipartite) |
 | [0990-satisfiability-of-equality-equations](https://github.com/udita1294/DSA_Practice/tree/master/0990-satisfiability-of-equality-equations) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/udita1294/DSA_Practice/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -972,6 +976,7 @@ A collection of LeetCode questions
 ## Shortest Path
 |  |
 | ------- |
+| [0743-network-delay-time](https://github.com/udita1294/DSA_Practice/tree/master/0743-network-delay-time) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/udita1294/DSA_Practice/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Topological Sort
 |  |
@@ -1044,4 +1049,8 @@ A collection of LeetCode questions
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/udita1294/DSA_Practice/tree/master/0146-lru-cache) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/udita1294/DSA_Practice/tree/master/0743-network-delay-time) |
 <!---LeetCode Topics End-->
