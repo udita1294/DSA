@@ -380,6 +380,7 @@ A collection of LeetCode questions
 | [0045-jump-game-ii](https://github.com/udita1294/DSA_Practice/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/udita1294/DSA_Practice/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/udita1294/DSA_Practice/tree/master/0055-jump-game) |
+| [0070-climbing-stairs](https://github.com/udita1294/DSA_Practice/tree/master/0070-climbing-stairs) |
 | [0115-distinct-subsequences](https://github.com/udita1294/DSA_Practice/tree/master/0115-distinct-subsequences) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/udita1294/DSA_Practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0131-palindrome-partitioning](https://github.com/udita1294/DSA_Practice/tree/master/0131-palindrome-partitioning) |
@@ -553,6 +554,7 @@ A collection of LeetCode questions
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/udita1294/DSA_Practice/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/udita1294/DSA_Practice/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/udita1294/DSA_Practice/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/udita1294/DSA_Practice/tree/master/0231-power-of-two) |
 | [0368-largest-divisible-subset](https://github.com/udita1294/DSA_Practice/tree/master/0368-largest-divisible-subset) |
@@ -978,6 +980,7 @@ A collection of LeetCode questions
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/udita1294/DSA_Practice/tree/master/0070-climbing-stairs) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/udita1294/DSA_Practice/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Fermat's Little Theorem
 |  |
