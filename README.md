@@ -563,6 +563,7 @@ A collection of LeetCode questions
 ## Math
 |  |
 | ------- |
+| [0007-reverse-integer](https://github.com/udita1294/DSA_Practice/tree/master/0007-reverse-integer) |
 | [0069-sqrtx](https://github.com/udita1294/DSA_Practice/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/udita1294/DSA_Practice/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/udita1294/DSA_Practice/tree/master/0189-rotate-array) |
