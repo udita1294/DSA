@@ -57,6 +57,7 @@ A collection of LeetCode questions
 | [0673-number-of-longest-increasing-subsequence](https://github.com/udita1294/DSA_Practice/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [0704-binary-search](https://github.com/udita1294/DSA_Practice/tree/master/0704-binary-search) |
 | [0733-flood-fill](https://github.com/udita1294/DSA_Practice/tree/master/0733-flood-fill) |
+| [0739-daily-temperatures](https://github.com/udita1294/DSA_Practice/tree/master/0739-daily-temperatures) |
 | [0746-min-cost-climbing-stairs](https://github.com/udita1294/DSA_Practice/tree/master/0746-min-cost-climbing-stairs) |
 | [0835-image-overlap](https://github.com/udita1294/DSA_Practice/tree/master/0835-image-overlap) |
 | [0860-lemonade-change](https://github.com/udita1294/DSA_Practice/tree/master/0860-lemonade-change) |
@@ -745,6 +746,7 @@ A collection of LeetCode questions
 | [0225-implement-stack-using-queues](https://github.com/udita1294/DSA_Practice/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/udita1294/DSA_Practice/tree/master/0232-implement-queue-using-stacks) |
 | [0678-valid-parenthesis-string](https://github.com/udita1294/DSA_Practice/tree/master/0678-valid-parenthesis-string) |
+| [0739-daily-temperatures](https://github.com/udita1294/DSA_Practice/tree/master/0739-daily-temperatures) |
 | [0856-score-of-parentheses](https://github.com/udita1294/DSA_Practice/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/udita1294/DSA_Practice/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/udita1294/DSA_Practice/tree/master/1021-remove-outermost-parentheses) |
@@ -975,6 +977,7 @@ A collection of LeetCode questions
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/udita1294/DSA_Practice/tree/master/0042-trapping-rain-water) |
+| [0739-daily-temperatures](https://github.com/udita1294/DSA_Practice/tree/master/0739-daily-temperatures) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/udita1294/DSA_Practice/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Bracket Sequences
 |  |
