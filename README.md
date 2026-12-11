@@ -540,6 +540,7 @@ A collection of LeetCode questions
 | [0023-merge-k-sorted-lists](https://github.com/udita1294/DSA_Practice/tree/master/0023-merge-k-sorted-lists) |
 | [0053-maximum-subarray](https://github.com/udita1294/DSA_Practice/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/udita1294/DSA_Practice/tree/master/0169-majority-element) |
+| [0190-reverse-bits](https://github.com/udita1294/DSA_Practice/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/udita1294/DSA_Practice/tree/master/0191-number-of-1-bits) |
 | [0347-top-k-frequent-elements](https://github.com/udita1294/DSA_Practice/tree/master/0347-top-k-frequent-elements) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/udita1294/DSA_Practice/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -798,6 +799,7 @@ A collection of LeetCode questions
 |  |
 | ------- |
 | [0136-single-number](https://github.com/udita1294/DSA_Practice/tree/master/0136-single-number) |
+| [0190-reverse-bits](https://github.com/udita1294/DSA_Practice/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/udita1294/DSA_Practice/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/udita1294/DSA_Practice/tree/master/0231-power-of-two) |
 | [0260-single-number-iii](https://github.com/udita1294/DSA_Practice/tree/master/0260-single-number-iii) |
