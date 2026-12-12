@@ -494,6 +494,7 @@ A collection of LeetCode questions
 | [0230-kth-smallest-element-in-a-bst](https://github.com/udita1294/DSA_Practice/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/udita1294/DSA_Practice/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/udita1294/DSA_Practice/tree/master/0547-number-of-provinces) |
+| [0572-subtree-of-another-tree](https://github.com/udita1294/DSA_Practice/tree/master/0572-subtree-of-another-tree) |
 | [0733-flood-fill](https://github.com/udita1294/DSA_Practice/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/udita1294/DSA_Practice/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/udita1294/DSA_Practice/tree/master/0785-is-graph-bipartite) |
@@ -787,6 +788,7 @@ A collection of LeetCode questions
 | [0226-invert-binary-tree](https://github.com/udita1294/DSA_Practice/tree/master/0226-invert-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/udita1294/DSA_Practice/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/udita1294/DSA_Practice/tree/master/0543-diameter-of-binary-tree) |
+| [0572-subtree-of-another-tree](https://github.com/udita1294/DSA_Practice/tree/master/0572-subtree-of-another-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/udita1294/DSA_Practice/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/udita1294/DSA_Practice/tree/master/0701-insert-into-a-binary-search-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/udita1294/DSA_Practice/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -806,6 +808,7 @@ A collection of LeetCode questions
 | [0226-invert-binary-tree](https://github.com/udita1294/DSA_Practice/tree/master/0226-invert-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/udita1294/DSA_Practice/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/udita1294/DSA_Practice/tree/master/0543-diameter-of-binary-tree) |
+| [0572-subtree-of-another-tree](https://github.com/udita1294/DSA_Practice/tree/master/0572-subtree-of-another-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/udita1294/DSA_Practice/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/udita1294/DSA_Practice/tree/master/0701-insert-into-a-binary-search-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/udita1294/DSA_Practice/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -1050,6 +1053,7 @@ A collection of LeetCode questions
 ## Hash Function
 |  |
 | ------- |
+| [0572-subtree-of-another-tree](https://github.com/udita1294/DSA_Practice/tree/master/0572-subtree-of-another-tree) |
 | [3934-smallest-unique-subarray](https://github.com/udita1294/DSA_Practice/tree/master/3934-smallest-unique-subarray) |
 ## Bucket Sort
 |  |
@@ -1096,4 +1100,8 @@ A collection of LeetCode questions
 | ------- |
 | [0743-network-delay-time](https://github.com/udita1294/DSA_Practice/tree/master/0743-network-delay-time) |
 | [1631-path-with-minimum-effort](https://github.com/udita1294/DSA_Practice/tree/master/1631-path-with-minimum-effort) |
+## String Matching
+|  |
+| ------- |
+| [0572-subtree-of-another-tree](https://github.com/udita1294/DSA_Practice/tree/master/0572-subtree-of-another-tree) |
 <!---LeetCode Topics End-->
