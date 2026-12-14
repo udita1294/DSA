@@ -459,6 +459,7 @@ A collection of LeetCode questions
 | [1202-smallest-string-with-swaps](https://github.com/udita1294/DSA_Practice/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/udita1294/DSA_Practice/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/udita1294/DSA_Practice/tree/master/1319-number-of-operations-to-make-network-connected) |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/udita1294/DSA_Practice/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1631-path-with-minimum-effort](https://github.com/udita1294/DSA_Practice/tree/master/1631-path-with-minimum-effort) |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/udita1294/DSA_Practice/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
 | [3310-remove-methods-from-project](https://github.com/udita1294/DSA_Practice/tree/master/3310-remove-methods-from-project) |
@@ -502,6 +503,7 @@ A collection of LeetCode questions
 | [1202-smallest-string-with-swaps](https://github.com/udita1294/DSA_Practice/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/udita1294/DSA_Practice/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/udita1294/DSA_Practice/tree/master/1319-number-of-operations-to-make-network-connected) |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/udita1294/DSA_Practice/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1631-path-with-minimum-effort](https://github.com/udita1294/DSA_Practice/tree/master/1631-path-with-minimum-effort) |
 | [2097-valid-arrangement-of-pairs](https://github.com/udita1294/DSA_Practice/tree/master/2097-valid-arrangement-of-pairs) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/udita1294/DSA_Practice/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
@@ -792,6 +794,7 @@ A collection of LeetCode questions
 | [0572-subtree-of-another-tree](https://github.com/udita1294/DSA_Practice/tree/master/0572-subtree-of-another-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/udita1294/DSA_Practice/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/udita1294/DSA_Practice/tree/master/0701-insert-into-a-binary-search-tree) |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/udita1294/DSA_Practice/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/udita1294/DSA_Practice/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/udita1294/DSA_Practice/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/udita1294/DSA_Practice/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -812,6 +815,7 @@ A collection of LeetCode questions
 | [0572-subtree-of-another-tree](https://github.com/udita1294/DSA_Practice/tree/master/0572-subtree-of-another-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/udita1294/DSA_Practice/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/udita1294/DSA_Practice/tree/master/0701-insert-into-a-binary-search-tree) |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/udita1294/DSA_Practice/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/udita1294/DSA_Practice/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/udita1294/DSA_Practice/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Bit Manipulation
