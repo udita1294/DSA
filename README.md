@@ -56,6 +56,7 @@ A collection of LeetCode questions
 | [0628-maximum-product-of-three-numbers](https://github.com/udita1294/DSA_Practice/tree/master/0628-maximum-product-of-three-numbers) |
 | [0646-maximum-length-of-pair-chain](https://github.com/udita1294/DSA_Practice/tree/master/0646-maximum-length-of-pair-chain) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/udita1294/DSA_Practice/tree/master/0673-number-of-longest-increasing-subsequence) |
+| [0695-max-area-of-island](https://github.com/udita1294/DSA_Practice/tree/master/0695-max-area-of-island) |
 | [0704-binary-search](https://github.com/udita1294/DSA_Practice/tree/master/0704-binary-search) |
 | [0733-flood-fill](https://github.com/udita1294/DSA_Practice/tree/master/0733-flood-fill) |
 | [0739-daily-temperatures](https://github.com/udita1294/DSA_Practice/tree/master/0739-daily-temperatures) |
@@ -459,6 +460,7 @@ A collection of LeetCode questions
 | [0301-remove-invalid-parentheses](https://github.com/udita1294/DSA_Practice/tree/master/0301-remove-invalid-parentheses) |
 | [0322-coin-change](https://github.com/udita1294/DSA_Practice/tree/master/0322-coin-change) |
 | [0547-number-of-provinces](https://github.com/udita1294/DSA_Practice/tree/master/0547-number-of-provinces) |
+| [0695-max-area-of-island](https://github.com/udita1294/DSA_Practice/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/udita1294/DSA_Practice/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/udita1294/DSA_Practice/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/udita1294/DSA_Practice/tree/master/0785-is-graph-bipartite) |
@@ -508,6 +510,7 @@ A collection of LeetCode questions
 | [0543-diameter-of-binary-tree](https://github.com/udita1294/DSA_Practice/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/udita1294/DSA_Practice/tree/master/0547-number-of-provinces) |
 | [0572-subtree-of-another-tree](https://github.com/udita1294/DSA_Practice/tree/master/0572-subtree-of-another-tree) |
+| [0695-max-area-of-island](https://github.com/udita1294/DSA_Practice/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/udita1294/DSA_Practice/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/udita1294/DSA_Practice/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/udita1294/DSA_Practice/tree/master/0785-is-graph-bipartite) |
@@ -530,6 +533,7 @@ A collection of LeetCode questions
 | [0128-longest-consecutive-sequence](https://github.com/udita1294/DSA_Practice/tree/master/0128-longest-consecutive-sequence) |
 | [0200-number-of-islands](https://github.com/udita1294/DSA_Practice/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/udita1294/DSA_Practice/tree/master/0547-number-of-provinces) |
+| [0695-max-area-of-island](https://github.com/udita1294/DSA_Practice/tree/master/0695-max-area-of-island) |
 | [0785-is-graph-bipartite](https://github.com/udita1294/DSA_Practice/tree/master/0785-is-graph-bipartite) |
 | [0990-satisfiability-of-equality-equations](https://github.com/udita1294/DSA_Practice/tree/master/0990-satisfiability-of-equality-equations) |
 | [1020-number-of-enclaves](https://github.com/udita1294/DSA_Practice/tree/master/1020-number-of-enclaves) |
@@ -546,6 +550,7 @@ A collection of LeetCode questions
 | [0036-valid-sudoku](https://github.com/udita1294/DSA_Practice/tree/master/0036-valid-sudoku) |
 | [0074-search-a-2d-matrix](https://github.com/udita1294/DSA_Practice/tree/master/0074-search-a-2d-matrix) |
 | [0200-number-of-islands](https://github.com/udita1294/DSA_Practice/tree/master/0200-number-of-islands) |
+| [0695-max-area-of-island](https://github.com/udita1294/DSA_Practice/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/udita1294/DSA_Practice/tree/master/0733-flood-fill) |
 | [0835-image-overlap](https://github.com/udita1294/DSA_Practice/tree/master/0835-image-overlap) |
 | [1020-number-of-enclaves](https://github.com/udita1294/DSA_Practice/tree/master/1020-number-of-enclaves) |
