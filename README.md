@@ -105,6 +105,7 @@ A collection of LeetCode questions
 | [2089-find-target-indices-after-sorting-array](https://github.com/udita1294/DSA_Practice/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/udita1294/DSA_Practice/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/udita1294/DSA_Practice/tree/master/2097-valid-arrangement-of-pairs) |
+| [2104-sum-of-subarray-ranges](https://github.com/udita1294/DSA_Practice/tree/master/2104-sum-of-subarray-ranges) |
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/udita1294/DSA_Practice/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
 | [2136-earliest-possible-day-of-full-bloom](https://github.com/udita1294/DSA_Practice/tree/master/2136-earliest-possible-day-of-full-bloom) |
 | [2187-minimum-time-to-complete-trips](https://github.com/udita1294/DSA_Practice/tree/master/2187-minimum-time-to-complete-trips) |
@@ -783,6 +784,7 @@ A collection of LeetCode questions
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/udita1294/DSA_Practice/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/udita1294/DSA_Practice/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/udita1294/DSA_Practice/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [2104-sum-of-subarray-ranges](https://github.com/udita1294/DSA_Practice/tree/master/2104-sum-of-subarray-ranges) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/udita1294/DSA_Practice/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Design
 |  |
@@ -1018,6 +1020,7 @@ A collection of LeetCode questions
 | ------- |
 | [0042-trapping-rain-water](https://github.com/udita1294/DSA_Practice/tree/master/0042-trapping-rain-water) |
 | [0739-daily-temperatures](https://github.com/udita1294/DSA_Practice/tree/master/0739-daily-temperatures) |
+| [2104-sum-of-subarray-ranges](https://github.com/udita1294/DSA_Practice/tree/master/2104-sum-of-subarray-ranges) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/udita1294/DSA_Practice/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Bracket Sequences
 |  |
