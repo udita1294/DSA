@@ -58,6 +58,7 @@ A collection of LeetCode questions
 | [0673-number-of-longest-increasing-subsequence](https://github.com/udita1294/DSA_Practice/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [0695-max-area-of-island](https://github.com/udita1294/DSA_Practice/tree/master/0695-max-area-of-island) |
 | [0704-binary-search](https://github.com/udita1294/DSA_Practice/tree/master/0704-binary-search) |
+| [0724-find-pivot-index](https://github.com/udita1294/DSA_Practice/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/udita1294/DSA_Practice/tree/master/0733-flood-fill) |
 | [0739-daily-temperatures](https://github.com/udita1294/DSA_Practice/tree/master/0739-daily-temperatures) |
 | [0746-min-cost-climbing-stairs](https://github.com/udita1294/DSA_Practice/tree/master/0746-min-cost-climbing-stairs) |
@@ -328,6 +329,7 @@ A collection of LeetCode questions
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/udita1294/DSA_Practice/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/udita1294/DSA_Practice/tree/master/0238-product-of-array-except-self) |
+| [0724-find-pivot-index](https://github.com/udita1294/DSA_Practice/tree/master/0724-find-pivot-index) |
 | [1140-stone-game-ii](https://github.com/udita1294/DSA_Practice/tree/master/1140-stone-game-ii) |
 | [1310-xor-queries-of-a-subarray](https://github.com/udita1294/DSA_Practice/tree/master/1310-xor-queries-of-a-subarray) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/udita1294/DSA_Practice/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
