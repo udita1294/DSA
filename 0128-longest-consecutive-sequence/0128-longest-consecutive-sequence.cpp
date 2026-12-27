@@ -1,18 +1,18 @@
-
 class Solution {
 public:
     int longestConsecutive(vector<int>& nums) {
-        unordered_set<int> s(nums.begin(), nums.end());
+        unordered_set<int>st(nums.begin(),nums.end());
         int ans = 0;
-        for (int x : s) {
-            if (s.find(x - 1) == s.end()) {
-                int cnt = 1;
+        int count = 0;
+        for(int x : st){
+            if(st.find(x - 1) == st.end()){
+                count = 1;
                 int curr = x;
-                while (s.find(curr + 1) != s.end()) {
+                while(st.find(curr+1) != st.end()){
+                    count++;
                     curr++;
-                    cnt++;
                 }
-                ans = max(ans, cnt);
+                ans = max(ans,count);
             }
         }
         return ans;
