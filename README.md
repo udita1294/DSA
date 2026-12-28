@@ -8,6 +8,7 @@ A collection of LeetCode questions
 | ------- |
 | [0001-two-sum](https://github.com/udita1294/DSA_Practice/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/udita1294/DSA_Practice/tree/master/0011-container-with-most-water) |
+| [0014-longest-common-prefix](https://github.com/udita1294/DSA_Practice/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/udita1294/DSA_Practice/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/udita1294/DSA_Practice/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/udita1294/DSA_Practice/tree/master/0027-remove-element) |
@@ -681,6 +682,7 @@ A collection of LeetCode questions
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/udita1294/DSA_Practice/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0014-longest-common-prefix](https://github.com/udita1294/DSA_Practice/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/udita1294/DSA_Practice/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/udita1294/DSA_Practice/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/udita1294/DSA_Practice/tree/master/0032-longest-valid-parentheses) |
@@ -1185,4 +1187,8 @@ A collection of LeetCode questions
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/udita1294/DSA_Practice/tree/master/0319-bulb-switcher) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/udita1294/DSA_Practice/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
