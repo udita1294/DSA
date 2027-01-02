@@ -83,6 +83,7 @@ A collection of LeetCode questions
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/udita1294/DSA_Practice/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1020-number-of-enclaves](https://github.com/udita1294/DSA_Practice/tree/master/1020-number-of-enclaves) |
 | [1048-longest-string-chain](https://github.com/udita1294/DSA_Practice/tree/master/1048-longest-string-chain) |
+| [1051-height-checker](https://github.com/udita1294/DSA_Practice/tree/master/1051-height-checker) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/udita1294/DSA_Practice/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1140-stone-game-ii](https://github.com/udita1294/DSA_Practice/tree/master/1140-stone-game-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/udita1294/DSA_Practice/tree/master/1202-smallest-string-with-swaps) |
@@ -324,6 +325,7 @@ A collection of LeetCode questions
 | [0976-largest-perimeter-triangle](https://github.com/udita1294/DSA_Practice/tree/master/0976-largest-perimeter-triangle) |
 | [0977-squares-of-a-sorted-array](https://github.com/udita1294/DSA_Practice/tree/master/0977-squares-of-a-sorted-array) |
 | [1048-longest-string-chain](https://github.com/udita1294/DSA_Practice/tree/master/1048-longest-string-chain) |
+| [1051-height-checker](https://github.com/udita1294/DSA_Practice/tree/master/1051-height-checker) |
 | [1096-brace-expansion-ii](https://github.com/udita1294/DSA_Practice/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/udita1294/DSA_Practice/tree/master/1202-smallest-string-with-swaps) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/udita1294/DSA_Practice/tree/master/1235-maximum-profit-in-job-scheduling) |
@@ -962,6 +964,7 @@ A collection of LeetCode questions
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/udita1294/DSA_Practice/tree/master/0912-sort-an-array) |
+| [1051-height-checker](https://github.com/udita1294/DSA_Practice/tree/master/1051-height-checker) |
 | [1833-maximum-ice-cream-bars](https://github.com/udita1294/DSA_Practice/tree/master/1833-maximum-ice-cream-bars) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/udita1294/DSA_Practice/tree/master/3517-smallest-palindromic-rearrangement-i) |
 ## Game Theory
@@ -1218,4 +1221,8 @@ A collection of LeetCode questions
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/udita1294/DSA_Practice/tree/master/0912-sort-an-array) |
+## Bubble Sort
+|  |
+| ------- |
+| [1051-height-checker](https://github.com/udita1294/DSA_Practice/tree/master/1051-height-checker) |
 <!---LeetCode Topics End-->
