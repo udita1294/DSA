@@ -2,25 +2,24 @@ class Solution {
 public:
     bool checkInclusion(string s1, string s2) {
         int n = s1.size();
-        int m = s2.size();
+        if(n > s2.size()) return false;
         unordered_map<char,int>mp1;
         unordered_map<char,int>mp2;
-
-        for(char x : s1){
-            mp1[x]++;
+        for(int i=0;i<n;i++){
+            mp1[s1[i]]++;
         }
-        int l=0;
-        int r = n-1;
-        
-        while(r<m){
-            mp2.clear();
-            for(int i=l;i<=r;i++){
-                mp2[s2[i]]++;
-            }
-            if(mp1 == mp2){
-                return true;
-            }
+        for(int i=0;i<n;i++){
+            mp2[s2[i]]++;
+        }
+        int l = 0;
+        int r = n;
+        while(r <= s2.size()){
+            if(mp1 == mp2) return true;
+            if(r == s2.size()) break;
+            mp2[s2[l]]--;
+            if(mp2[s2[l]] == 0) mp2.erase(s2[l]);
             l++;
+            mp2[s2[r]]++;
             r++;
         }
         return false;
