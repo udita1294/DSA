@@ -85,6 +85,7 @@ A collection of LeetCode questions
 | [1048-longest-string-chain](https://github.com/udita1294/DSA_Practice/tree/master/1048-longest-string-chain) |
 | [1051-height-checker](https://github.com/udita1294/DSA_Practice/tree/master/1051-height-checker) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/udita1294/DSA_Practice/tree/master/1091-shortest-path-in-binary-matrix) |
+| [1122-relative-sort-array](https://github.com/udita1294/DSA_Practice/tree/master/1122-relative-sort-array) |
 | [1140-stone-game-ii](https://github.com/udita1294/DSA_Practice/tree/master/1140-stone-game-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/udita1294/DSA_Practice/tree/master/1202-smallest-string-with-swaps) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/udita1294/DSA_Practice/tree/master/1235-maximum-profit-in-job-scheduling) |
@@ -205,6 +206,7 @@ A collection of LeetCode questions
 | [0974-subarray-sums-divisible-by-k](https://github.com/udita1294/DSA_Practice/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1048-longest-string-chain](https://github.com/udita1294/DSA_Practice/tree/master/1048-longest-string-chain) |
 | [1096-brace-expansion-ii](https://github.com/udita1294/DSA_Practice/tree/master/1096-brace-expansion-ii) |
+| [1122-relative-sort-array](https://github.com/udita1294/DSA_Practice/tree/master/1122-relative-sort-array) |
 | [1202-smallest-string-with-swaps](https://github.com/udita1294/DSA_Practice/tree/master/1202-smallest-string-with-swaps) |
 | [1248-count-number-of-nice-subarrays](https://github.com/udita1294/DSA_Practice/tree/master/1248-count-number-of-nice-subarrays) |
 | [1386-cinema-seat-allocation](https://github.com/udita1294/DSA_Practice/tree/master/1386-cinema-seat-allocation) |
@@ -327,6 +329,7 @@ A collection of LeetCode questions
 | [1048-longest-string-chain](https://github.com/udita1294/DSA_Practice/tree/master/1048-longest-string-chain) |
 | [1051-height-checker](https://github.com/udita1294/DSA_Practice/tree/master/1051-height-checker) |
 | [1096-brace-expansion-ii](https://github.com/udita1294/DSA_Practice/tree/master/1096-brace-expansion-ii) |
+| [1122-relative-sort-array](https://github.com/udita1294/DSA_Practice/tree/master/1122-relative-sort-array) |
 | [1202-smallest-string-with-swaps](https://github.com/udita1294/DSA_Practice/tree/master/1202-smallest-string-with-swaps) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/udita1294/DSA_Practice/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/udita1294/DSA_Practice/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
@@ -965,6 +968,7 @@ A collection of LeetCode questions
 | ------- |
 | [0912-sort-an-array](https://github.com/udita1294/DSA_Practice/tree/master/0912-sort-an-array) |
 | [1051-height-checker](https://github.com/udita1294/DSA_Practice/tree/master/1051-height-checker) |
+| [1122-relative-sort-array](https://github.com/udita1294/DSA_Practice/tree/master/1122-relative-sort-array) |
 | [1833-maximum-ice-cream-bars](https://github.com/udita1294/DSA_Practice/tree/master/1833-maximum-ice-cream-bars) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/udita1294/DSA_Practice/tree/master/3517-smallest-palindromic-rearrangement-i) |
 ## Game Theory
@@ -1225,4 +1229,9 @@ A collection of LeetCode questions
 |  |
 | ------- |
 | [1051-height-checker](https://github.com/udita1294/DSA_Practice/tree/master/1051-height-checker) |
+| [1122-relative-sort-array](https://github.com/udita1294/DSA_Practice/tree/master/1122-relative-sort-array) |
+## Quicksort
+|  |
+| ------- |
+| [1122-relative-sort-array](https://github.com/udita1294/DSA_Practice/tree/master/1122-relative-sort-array) |
 <!---LeetCode Topics End-->
